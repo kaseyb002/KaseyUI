@@ -7,7 +7,7 @@ public protocol LoadableView: View {
     associatedtype DataStore
     associatedtype Deps
     
-    nonisolated static func load(
+    static func load(
         dataStore: DataStore,
         requiredData: RequiredData,
         isPresentedModally: Bool
